@@ -1,0 +1,257 @@
+/* ========================================
+   Explore Destinations Section
+   ======================================== */
+
+.explore-destinations {
+  padding: 60px 80px;
+  background-color: #ffffff;
+}
+
+/* Header */
+.explore-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.explore-title {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #1E1E1E;
+  margin: 0;
+}
+
+/* Controls */
+.explore-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-all-btn {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #BF711E;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.3s ease;
+}
+
+.view-all-btn:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.scroll-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #E4E2DD;
+  border-radius: 60px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #1E1E1E;
+}
+
+.scroll-btn:hover {
+  background: #f5f5f5;
+  border-color: #d0cec9;
+}
+
+.scroll-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.scroll-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Scroll Container */
+.destinations-scroll-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.destinations-scroll-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.destinations-grid {
+  display: flex;
+  gap: 30px;
+}
+
+/* ========================================
+   Destination Card
+   ======================================== */
+
+.destination-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 172px;
+  width: 172px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+}
+
+.destination-image {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.destination-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.destination-card:hover .destination-image img {
+  transform: scale(1.05);
+}
+
+.destination-name {
+  width: 100%;
+}
+
+.destination-name p {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #1E1E1E;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+/* Tablet - 768px and below */
+@media screen and (max-width: 768px) {
+  .explore-destinations {
+    padding: 40px 40px;
+  }
+
+  .explore-title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .destinations-grid {
+    gap: 20px;
+  }
+
+  .destination-card {
+    min-width: 150px;
+    width: 150px;
+  }
+
+  .destination-image {
+    height: 150px;
+  }
+}
+
+/* Mobile - 480px and below */
+@media screen and (max-width: 480px) {
+  .explore-destinations {
+    padding: 30px 20px;
+  }
+
+  .explore-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .explore-title {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .explore-controls {
+    align-self: flex-end;
+  }
+
+  .view-all-btn {
+    font-size: 11px;
+  }
+
+  .scroll-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .scroll-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .destinations-grid {
+    gap: 15px;
+  }
+
+  .destination-card {
+    min-width: 130px;
+    width: 130px;
+  }
+
+  .destination-image {
+    height: 130px;
+  }
+
+  .destination-name p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+/* Large Desktop - 1920px and above */
+@media screen and (min-width: 1920px) {
+  .explore-destinations {
+    padding: 80px 120px;
+  }
+
+  .explore-title {
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .destination-card {
+    min-width: 200px;
+    width: 200px;
+  }
+
+  .destination-image {
+    height: 210px;
+  }
+}
